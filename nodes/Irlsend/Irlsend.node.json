@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-irlsend.irlsend",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication", "Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://irlsend.com/developers/" }],
+		"primaryDocumentation": [{ "url": "https://irlsend.com/developers/" }]
+	}
+}
